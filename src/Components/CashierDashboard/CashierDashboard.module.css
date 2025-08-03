@@ -1,0 +1,14 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #101e3a, #0f172a);
+  color: white;
+  padding: 20px;
+}
+
+.main {
+  display: flex;
+  gap: 20px;
+}
+.viewArea {
+  width: 75%;
+}
